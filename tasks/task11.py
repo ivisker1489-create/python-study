@@ -13,7 +13,7 @@
 
 # ЛУЧШИЙ СПОСОБ — with: он сам закрывает файл (как автосохранение):
 #   with open("games.txt", "w", encoding="utf-8") as f:
-#       f.write("Скайрим\n")          # \n — перевод строки (Enter)
+#       f.write("Аркания\n")          # \n — перевод строки (Enter)
 #   with open("games.txt", "r", encoding="utf-8") as f:
 #       text = f.read()               # читаем ВЕСЬ файл одной строкой
 #       print(text)
@@ -40,9 +40,9 @@
 
 # Пиши код здесь:
 with open("games.txt", "w", encoding="utf-8") as f:
-    f.write("Скайрим\n")
-    f.write("ПОЕ2\n")
-    f.write("ПОЕ1\n")
+    f.write("Аркания\n")
+    f.write("Путь 2\n")
+    f.write("Путь 1\n")
 with open("games.txt", "r", encoding="utf-8") as f:
     text = f.read()
     print(text)
@@ -64,7 +64,7 @@ with open("games.txt", "r", encoding="utf-8") as f:
 
 # Пиши код здесь:
 with open("games.txt", "a", encoding="utf-8") as f:
-    f.write("War thunder\n")
+    f.write("Гром небес\n")
 with open("games.txt", "r", encoding="utf-8") as f:
     text = f.read()
     print(text)
